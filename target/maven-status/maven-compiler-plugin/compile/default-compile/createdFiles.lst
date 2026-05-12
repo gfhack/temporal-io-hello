@@ -1,0 +1,7 @@
+helloworkflow\SayHelloWorker.class
+helloworkflow\SayHelloWorkflowImpl.class
+helloworkflow\GreetActivitiesImpl.class
+helloworkflow\GreetActivities.class
+helloworkflow\App.class
+helloworkflow\SayHelloWorkflow.class
+helloworkflow\Starter.class
